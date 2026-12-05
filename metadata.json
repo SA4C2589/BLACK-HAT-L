@@ -1,0 +1,6 @@
+{
+  "name": "BlackHatL",
+  "description": "Advanced passive and active Information Gathering (OSINT) suite with 19 live reconnaissance modules, Termux/Kali-style workspace terminal, and deep scan pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
